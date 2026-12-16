@@ -5,7 +5,8 @@ This repository includes or adapts third-party materials. Keep the notices below
 ## React Bits
 
 - Upstream: https://github.com/DavidHDev/react-bits
-- License: MIT + Commons Clause, version 1.0.
+- License source: upstream `LICENSE.md`, checked at revision `6d8aba2fb120c47160fa415418daff032386372a`.
+- License: MIT + Commons Clause, version 1.0; the local copy is kept verbatim from the upstream license file.
 - Components identified during review: GlassSurface.jsx and PatternWaves.jsx (adapted).
 - The upstream license permits use in an application, website or product, including commercial use, but restricts selling, sublicensing or redistributing the components themselves as standalone components, bundles or ports.
 - License text: [REACT-BITS-LICENSE.md](./REACT-BITS-LICENSE.md).
@@ -20,7 +21,7 @@ This repository includes or adapts third-party materials. Keep the notices below
 
 ## Third-party images and icons
 
-The skill bundle includes image and icon assets with individual authorship and license metadata. Preserve the original credits.json and icons-credits.json files alongside their assets when moving, copying or publishing those assets. For Creative Commons material, retain the attribution, license link and any other notices required by the individual license. This notice does not replace those per-asset credits.
+If image or icon assets from the skill bundle are present in the deployed project, preserve their original `credits.json` and `icons-credits.json` files alongside those assets when moving, copying or publishing them. For Creative Commons material, retain the attribution, license link and any other notices required by the individual license. This notice does not replace those per-asset credits.
 
 ## Other dependencies
 
