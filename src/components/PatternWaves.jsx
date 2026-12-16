@@ -1,5 +1,10 @@
 'use client';
 
+/* Adapted from React Bits (https://github.com/DavidHDev/react-bits).
+ * Copyright (c) 2026 David Haz.
+ * License: MIT + Commons Clause; see /REACT-BITS-LICENSE.md.
+ * These components are used as part of this portfolio website, not redistributed standalone.
+ */
 import { memo, useEffect, useMemo, useRef } from 'react';
 import { Renderer, Program, Mesh, Triangle, RenderTarget, Texture } from 'ogl';
 
